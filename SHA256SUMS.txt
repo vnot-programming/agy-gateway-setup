@@ -1,0 +1,5 @@
+8611dc45e80958d6a1c0361b05399bcf0a3f9a2710bafaa7abf998db8a65da46  agy-gateway-ext.vsix
+a0e23c0c406e3bb8f96ee6f748d0c032bae868718ea6b4817526a6db0fd3e0d6  agy-gateway-ext-darwin-arm64
+75614e75733ab983a8b828481deecb01adbf2fbf8594d23423cdfc7878ad4c25  agy-gateway-ext-darwin-amd64
+c36e1df9e48895544b6cac18b662c02697379c574e8247d12c2f30249f0bbed1  agy-gateway-ext-linux-arm64
+57ac816e8ef767f05deaf41f0b74d0a6629f61093691463f030d634ab8ba1c15  agy-gateway-ext-linux-amd64
